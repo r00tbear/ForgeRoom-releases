@@ -1,21 +1,31 @@
-# ForgeRoom — releases
+# ForgeRoom
 
-Built macOS packages for [ForgeRoom](https://github.com/r00tbear/ForgeRoom), a
-local-first desktop app for running a team of agents on your own machine.
+ForgeRoom is a desktop app for the Mac. It keeps your projects, decisions and tasks on your own computer and works with the AI tools you already use.
 
-This repository holds **only the binaries and the update feed**. The source
-lives in the private ForgeRoom repository; nothing here is built from code in
-this repository.
+## Download
 
-Every release carries:
+### [Download ForgeRoom 0.3.97 for Mac](https://github.com/r00tbear/ForgeRoom-releases/releases/download/v0.3.97/ForgeRoom-0.3.97-Apple-Silicon-arm64.dmg)
 
-| File | What it is |
-|---|---|
-| `ForgeRoom-<version>-Apple-Silicon.dmg` | installer for M-series Macs |
-| `ForgeRoom-<version>-Intel.dmg` | installer for Intel Macs |
-| `ForgeRoom-<version>-*.zip` | the same builds, as the in-app updater fetches them |
-| `latest-mac.yml` | the update feed the app reads to find a newer version |
-| `SHA256SUMS-<version>.txt` | checksums for the two installers |
+For Macs with Apple Silicon (M-series chips). This is the newest version; the link is updated with every release.
 
-The app checks this repository for updates on its own. To install by hand, take
-the `.dmg` that matches your Mac and verify it against `SHA256SUMS`.
+**Which Mac do I have?** Open the Apple menu, then **About This Mac**.
+- **Chip: Apple M…** means the download above is the right one.
+- **Processor: Intel** means there is no build for your Mac right now. Intel builds will return in a later release.
+
+Windows: coming later.
+
+## Install
+
+1. Open the downloaded `.dmg` file.
+2. Drag **ForgeRoom** into **Applications**.
+3. Open ForgeRoom from Applications.
+
+The app is signed and notarized by Apple, so macOS opens it without a security warning.
+
+## Updates
+
+ForgeRoom updates itself. When a new version is out, the app offers **Update**. You don't need to come back to this page.
+
+## The other files on the release page
+
+You don't need them. The `.app.tar.gz`, `.sig` and `latest.json` files are for the app's own updater. `SHA256SUMS` lets you check that the download is intact.
