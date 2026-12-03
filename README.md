@@ -4,7 +4,7 @@ ForgeRoom is a desktop app for the Mac. It keeps your projects, decisions and ta
 
 ## Download
 
-### [Download ForgeRoom 0.3.98 for Mac](https://github.com/r00tbear/ForgeRoom-releases/releases/download/v0.3.98/ForgeRoom-0.3.98-Apple-Silicon-arm64.dmg)
+### [Download ForgeRoom 0.3.99 for Mac](https://github.com/r00tbear/ForgeRoom-releases/releases/download/v0.3.99/ForgeRoom-0.3.99-Apple-Silicon-arm64.dmg)
 
 For Macs with Apple Silicon (M-series chips). This is the newest version; the link is updated with every release.
 
